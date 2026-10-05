@@ -103,10 +103,10 @@ test('the Festival of Lights window parses with the meet/parade note kept', () =
   assert.match(e.description, /meet 3:00, parade at 6:00/);
 });
 
-test('every event in the table now carries a concrete time except the no-rehearsal notice', () => {
+test('every event in the table now carries a concrete time except the no-rehearsal notices', () => {
   const allDay = events.filter((ev) => ev.allDay);
-  assert.equal(allDay.length, 1, `unexpected all-day events: ${allDay.map((e) => e.summary).join('; ')}`);
-  assert.match(allDay[0].summary, /no rehearsal/);
+  const unexpected = allDay.filter((ev) => !/no rehearsal/i.test(ev.summary));
+  assert.equal(unexpected.length, 0, `unexpected all-day events: ${unexpected.map((e) => e.summary).join('; ')}`);
 });
 
 test('the weekly rehearsal bullet list parses', () => {
