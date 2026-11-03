@@ -228,6 +228,8 @@ The donation short links are Cloudflare Single Redirect rules (NOT in `_redirect
   from Back-to-School. The MBCG page and the donate page's MBCG section link here.
 - `/sponsor-mbcg` → a Square payment link for MBCG sponsorships (not linked from any
   page; shared directly).
+- `/programs/mbcg/banquet` → the MBCG banquet JotForm (not linked from any page; shared
+  directly).
 
 Always link to the short path — never a JotForm/Square URL directly — so traffic stays on
 our own domain and the target can be changed in one place each year.
@@ -308,8 +310,8 @@ permission. See `docs/cloudflare-configuration.md` §9.
   and Email Routing were applied via the dashboard + REST API and are fully documented in
   **`docs/cloudflare-configuration.md`** (with exact API calls, verify commands, and undo
   steps). Read it before touching Cloudflare.
-- **Never commit secrets.** The Cloudflare API token lives in a file outside the repo
-  (`~/lahsperformingartsboosters-www-claude.txt`); read it at runtime, never echo or commit it.
+- **Never commit secrets.** The Cloudflare API token is the `CLOUDFLARE_API_TOKEN`
+  environment variable; read it at runtime, never echo or commit it.
 
 ## Roadmap / pending
 
