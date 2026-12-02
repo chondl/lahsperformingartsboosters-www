@@ -366,12 +366,14 @@ the `http_request_dynamic_redirect` ruleset), **not** in `public/_redirects`.
 | `/donate-mbcg` | `https://form.jotform.com/lahsmusictreasurer/mbcg-2026` (preserves query string) | 302 |
 | `/sponsor-mbcg` | `https://square.link/u/2K1dNCeR` (preserves query string) | 302 |
 | `/programs/mbcg/banquet` | `https://form.jotform.com/lahsmusictreasurer/mbcg-banquet` (preserves query string) | 302 |
+| `/programs/instrumental-music/string-camp` | `https://form.jotform.com/lahsmusictreasurer/string-camp` (preserves query string) | 302 |
 
 Ruleset id `9afbdc4c0ace4da18463e51fb7dc4be1`; `/bts` rule id `2aff1a15efd64a7484ef0c9546d49403`;
 `/donate-mbcg` rule id `cad88e69dd8a4ff3ab09059ea9f4e06f` (added 2026-08-27 via the API below);
 `/sponsor-mbcg` rule id `1d8b2d3ffa36409bbbad3bdb4f35aefb` (added 2026-09-04, Square payment link
 for MBCG sponsorships); `/programs/mbcg/banquet` rule id `5001c33a8cbe4118a2a5ff5182e6ac11`
-(added 2026-11-03, MBCG banquet JotForm).
+(added 2026-11-03, MBCG banquet JotForm); `/programs/instrumental-music/string-camp` rule id
+`67f71240f807415daaaa5eacf65c1dd0` (added 2026-12-02, orchestra string camp donation JotForm).
 
 **Editing via API** requires the **Zone → Single Redirect → Edit** scope (labeled
 "Single Redirect" in the token UI, *not* "Dynamic Redirect"). This was added to the token

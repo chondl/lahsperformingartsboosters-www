@@ -230,6 +230,8 @@ The donation short links are Cloudflare Single Redirect rules (NOT in `_redirect
   page; shared directly).
 - `/programs/mbcg/banquet` → the MBCG banquet JotForm (not linked from any page; shared
   directly).
+- `/programs/instrumental-music/string-camp` → the orchestra string camp donation JotForm
+  (not linked from any page; shared directly).
 
 Always link to the short path — never a JotForm/Square URL directly — so traffic stays on
 our own domain and the target can be changed in one place each year.
