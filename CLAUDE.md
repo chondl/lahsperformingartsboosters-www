@@ -353,3 +353,6 @@ permission. See `docs/cloudflare-configuration.md` §9.
 - For new features, follow the same flow (brainstorm → spec → plan) rather than coding
   straight away. Keep commits small and conventional (`feat:`, `fix:`, `chore:`, `docs:`).
 - User preference: **do not put time estimates or priorities** in plans/todos.
+- **Push every commit to GitHub right away** (`git push origin main`) — GitHub should
+  always have the latest. The auto-deploy a push triggers is expected, not a reason to hold
+  a commit back locally.
